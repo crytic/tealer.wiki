@@ -2,7 +2,7 @@
 
 - [Usage](./Usage): How to use Tealer
     - [Detector Documentation](./Detector-Documentation)
-    - [Printer Documentation](./Printer-documentation.md)
+    - [Printer Documentation](./Printer-documentation)
 - [Developer installation](./Developer-installation): How to extend Tealer
 
 ## Troubleshooting
