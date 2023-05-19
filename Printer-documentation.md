@@ -52,7 +52,7 @@ Information of instructions:
 $ tealer examples/printers/cfg.teal --print cfg
 ```
 
-<img src="https://raw.githubusercontent.com/crytic/tealer/dev-printer-examples/examples/printers/cfg_full_cfg.dot.png">
+<img src="https://raw.githubusercontent.com/crytic/tealer/main/examples/printers/cfg_full_cfg.dot.png">
 
 ## Subroutine CFG
 
@@ -71,11 +71,11 @@ $ tealer examples/printers/subroutine-cfg.teal --print subroutine-cfg
 
 #### Full contract CFG
 
-<img src="https://raw.githubusercontent.com/crytic/tealer/dev-printer-examples/examples/printers/subroutine-cfg_contract_shortened_cfg.dot.png">
+<img src="https://raw.githubusercontent.com/crytic/tealer/main/examples/printers/subroutine-cfg_contract_shortened_cfg.dot.png">
 
 #### foo_bar subroutine CFG
 
-<img src="https://raw.githubusercontent.com/crytic/tealer/dev-printer-examples/examples/printers/subroutine-cfg_foobar_cfg.dot.png">
+<img src="https://raw.githubusercontent.com/crytic/tealer/main/examples/printers/subroutine-cfg_foobar_cfg.dot.png">
 
 ## Call Graph
 
@@ -91,7 +91,7 @@ Export the subroutine call-graph to a dot file.
 $ tealer examples/printers/call-graph.teal --print call-graph
 ```
 
-<img src="https://raw.githubusercontent.com/crytic/tealer/dev-printer-examples/examples/printers/call-graph.dot.png">
+<img src="https://raw.githubusercontent.com/crytic/tealer/main/examples/printers/call-graph.dot.png">
 
 
 ## Human Summary
@@ -142,4 +142,4 @@ Understanding possible values(`S`) of a field `F` for a basic block `B`:
 $ tealer examples/printers/transaction-context.teal --print transaction-context
 ```
 
-<img src="https://raw.githubusercontent.com/crytic/tealer/dev-printer-examples/examples/printers/transaction-context.dot.png">
+<img src="https://raw.githubusercontent.com/crytic/tealer/main/examples/printers/transaction-context.dot.png">
